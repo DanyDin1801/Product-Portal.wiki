@@ -11,4 +11,5 @@ It's best to pick someone who has knowledge about the matter. The issue does not
 
 # Merge
 When the issue is implemented and you think it's done, you can create a pull request and ask people to review it.
+
 Before you can merge an issue to the master branch, the pull request should also at least be **reviewed** and **approved** by two collaborators. The pull request should be merged by the person tho picked up the issue or by someone who mostly worked on it.
